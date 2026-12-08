@@ -1,0 +1,13 @@
+cost_center_id,cost_center_name,bu_id,function
+CC-110,Sales NA,BU-NA,Sales
+CC-120,Operations NA,BU-NA,Operations
+CC-130,Marketing NA,BU-NA,Marketing
+CC-140,G&A NA,BU-NA,G&A
+CC-210,Sales EU,BU-EU,Sales
+CC-220,Delivery EU,BU-EU,Operations
+CC-230,Marketing EU,BU-EU,Marketing
+CC-240,G&A EU,BU-EU,G&A
+CC-310,Sales APAC,BU-AP,Sales
+CC-320,Engineering APAC,BU-AP,Operations
+CC-330,Marketing APAC,BU-AP,Marketing
+CC-340,G&A APAC,BU-AP,G&A

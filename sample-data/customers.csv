@@ -1,0 +1,121 @@
+customer_id,customer_name,segment,bu_id,payment_terms,terms_days,credit_limit
+C-0001,Harbor Labs,Enterprise,BU-NA,NET45,45,600000.0
+C-0002,Harbor Engineering,Enterprise,BU-NA,NET45,45,600000.0
+C-0003,Highland Labs,Enterprise,BU-NA,NET30,30,600000.0
+C-0004,Lumen Foods,Enterprise,BU-NA,NET45,45,600000.0
+C-0005,Keystone Partners,Enterprise,BU-NA,NET30,30,600000.0
+C-0006,Evergreen Systems,Enterprise,BU-NA,NET30,30,600000.0
+C-0007,Vantage Holdings,Enterprise,BU-NA,NET30,30,600000.0
+C-0008,Clearview Retail Group,Enterprise,BU-NA,NET30,30,600000.0
+C-0009,Oakridge Labs,Enterprise,BU-NA,NET45,45,600000.0
+C-0010,Cobalt Industries,Mid-Market,BU-NA,NET30,30,240000.0
+C-0011,Highland Engineering,Mid-Market,BU-NA,NET30,30,240000.0
+C-0012,Ironclad Supply,Mid-Market,BU-NA,NET30,30,240000.0
+C-0013,Westfield Retail Group,Mid-Market,BU-NA,NET30,30,240000.0
+C-0014,Keystone Health,Mid-Market,BU-NA,NET30,30,240000.0
+C-0015,Clearview Energy,Mid-Market,BU-NA,NET30,30,240000.0
+C-0016,Sterling Engineering,Mid-Market,BU-NA,NET30,30,240000.0
+C-0017,Granite Holdings,Mid-Market,BU-NA,NET30,30,240000.0
+C-0018,Harbor Manufacturing,Mid-Market,BU-NA,NET30,30,240000.0
+C-0019,Crescent Holdings,Mid-Market,BU-NA,NET30,30,240000.0
+C-0020,Westfield Manufacturing,Mid-Market,BU-NA,NET30,30,240000.0
+C-0021,Brightpath Health,Mid-Market,BU-NA,NET30,30,240000.0
+C-0022,Lumen Industries,Mid-Market,BU-NA,NET30,30,240000.0
+C-0023,Evergreen Engineering,Mid-Market,BU-NA,NET30,30,240000.0
+C-0024,Meridian Foods,Mid-Market,BU-NA,NET30,30,240000.0
+C-0025,Apex Health,Mid-Market,BU-NA,NET30,30,240000.0
+C-0026,Crescent Engineering,Mid-Market,BU-NA,NET30,30,240000.0
+C-0027,Vantage Analytics,SMB,BU-NA,NET30,30,75000.0
+C-0028,Sterling Analytics,SMB,BU-NA,NET30,30,75000.0
+C-0029,Brightpath Industries,SMB,BU-NA,NET30,30,75000.0
+C-0030,Bluewater Foods,SMB,BU-NA,NET30,30,75000.0
+C-0031,Vantage Manufacturing,SMB,BU-NA,NET30,30,75000.0
+C-0032,Pioneer Analytics,SMB,BU-NA,NET30,30,75000.0
+C-0033,Crescent Foods,SMB,BU-NA,NET30,30,75000.0
+C-0034,Northstar Industries,SMB,BU-NA,NET15,15,75000.0
+C-0035,Clearview Foods,SMB,BU-NA,NET15,15,75000.0
+C-0036,Trident Health,SMB,BU-NA,NET30,30,75000.0
+C-0037,Granite Retail Group,SMB,BU-NA,NET30,30,75000.0
+C-0038,Brightpath Retail Group,SMB,BU-NA,NET15,15,75000.0
+C-0039,Northstar Supply,SMB,BU-NA,NET30,30,75000.0
+C-0040,Keystone Supply,SMB,BU-NA,NET30,30,75000.0
+C-0041,Keystone Foods,SMB,BU-NA,NET30,30,75000.0
+C-0042,Evergreen Networks,SMB,BU-NA,NET30,30,75000.0
+C-0043,Highland Manufacturing,SMB,BU-NA,NET30,30,75000.0
+C-0044,Evergreen Holdings,SMB,BU-NA,NET30,30,75000.0
+C-0045,Kingsmere Health Board,Public Sector,BU-NA,NET30,30,360000.0
+C-0046,Lakeside Health Board,Public Sector,BU-NA,NET30,30,360000.0
+C-0047,Brookvale Transit Authority,Public Sector,BU-NA,NET30,30,360000.0
+C-0048,Glenwood Transit Authority,Public Sector,BU-NA,NET30,30,360000.0
+C-0049,Westbrook Water District,Public Sector,BU-NA,NET30,30,360000.0
+C-0050,Kingsmere Transit Authority,Public Sector,BU-NA,NET30,30,360000.0
+C-0051,Redwood Networks,Enterprise,BU-EU,NET30,30,600000.0
+C-0052,Brightpath Analytics,Enterprise,BU-EU,NET45,45,600000.0
+C-0053,Crescent Energy,Enterprise,BU-EU,NET30,30,600000.0
+C-0054,Bluewater Energy,Enterprise,BU-EU,NET45,45,600000.0
+C-0055,Granite Analytics,Enterprise,BU-EU,NET45,45,600000.0
+C-0056,Trident Manufacturing,Enterprise,BU-EU,NET30,30,600000.0
+C-0057,Redwood Industries,Enterprise,BU-EU,NET30,30,600000.0
+C-0058,Meridian Health,Mid-Market,BU-EU,NET30,30,240000.0
+C-0059,Redwood Logistics,Mid-Market,BU-EU,NET30,30,240000.0
+C-0060,Bluewater Partners,Mid-Market,BU-EU,NET30,30,240000.0
+C-0061,Trident Labs,Mid-Market,BU-EU,NET30,30,240000.0
+C-0062,Brightpath Networks,Mid-Market,BU-EU,NET30,30,240000.0
+C-0063,Silverline Industries,Mid-Market,BU-EU,NET30,30,240000.0
+C-0064,Meridian Retail Group,Mid-Market,BU-EU,NET30,30,240000.0
+C-0065,Horizon Manufacturing,Mid-Market,BU-EU,NET30,30,240000.0
+C-0066,Brightpath Manufacturing,Mid-Market,BU-EU,NET30,30,240000.0
+C-0067,Westfield Systems,Mid-Market,BU-EU,NET30,30,240000.0
+C-0068,Granite Health,Mid-Market,BU-EU,NET30,30,240000.0
+C-0069,Redwood Foods,Mid-Market,BU-EU,NET30,30,240000.0
+C-0070,Pioneer Networks,Mid-Market,BU-EU,NET30,30,240000.0
+C-0071,Vantage Networks,SMB,BU-EU,NET30,30,75000.0
+C-0072,Evergreen Manufacturing,SMB,BU-EU,NET30,30,75000.0
+C-0073,Crescent Retail Group,SMB,BU-EU,NET15,15,75000.0
+C-0074,Ironclad Systems,SMB,BU-EU,NET30,30,75000.0
+C-0075,Apex Logistics,SMB,BU-EU,NET30,30,75000.0
+C-0076,Highland Health,SMB,BU-EU,NET30,30,75000.0
+C-0077,Redwood Manufacturing,SMB,BU-EU,NET30,30,75000.0
+C-0078,Cobalt Energy,SMB,BU-EU,NET15,15,75000.0
+C-0079,Granite Systems,SMB,BU-EU,NET15,15,75000.0
+C-0080,Horizon Logistics,SMB,BU-EU,NET30,30,75000.0
+C-0081,Keystone Analytics,SMB,BU-EU,NET15,15,75000.0
+C-0082,Apex Engineering,SMB,BU-EU,NET30,30,75000.0
+C-0083,Crescent Logistics,SMB,BU-EU,NET30,30,75000.0
+C-0084,Pioneer Energy,SMB,BU-EU,NET30,30,75000.0
+C-0085,Meridian Manufacturing,SMB,BU-EU,NET30,30,75000.0
+C-0086,Brookvale Health Board,Public Sector,BU-EU,NET30,30,360000.0
+C-0087,Millbrook Transit Authority,Public Sector,BU-EU,NET30,30,360000.0
+C-0088,Riverton Housing Agency,Public Sector,BU-EU,NET30,30,360000.0
+C-0089,Westbrook Housing Agency,Public Sector,BU-EU,NET30,30,360000.0
+C-0090,Stonebridge Health Board,Public Sector,BU-EU,NET30,30,360000.0
+C-0091,Vantage Industries,Enterprise,BU-AP,NET45,45,600000.0
+C-0092,Bluewater Labs,Enterprise,BU-AP,NET45,45,600000.0
+C-0093,Trident Networks,Enterprise,BU-AP,NET30,30,600000.0
+C-0094,Harbor Retail Group,Enterprise,BU-AP,NET45,45,600000.0
+C-0095,Horizon Networks,Enterprise,BU-AP,NET45,45,600000.0
+C-0096,Bluewater Systems,Mid-Market,BU-AP,NET30,30,240000.0
+C-0097,Trident Logistics,Mid-Market,BU-AP,NET30,30,240000.0
+C-0098,Evergreen Analytics,Mid-Market,BU-AP,NET30,30,240000.0
+C-0099,Westfield Networks,Mid-Market,BU-AP,NET30,30,240000.0
+C-0100,Pioneer Manufacturing,Mid-Market,BU-AP,NET30,30,240000.0
+C-0101,Evergreen Logistics,Mid-Market,BU-AP,NET30,30,240000.0
+C-0102,Clearview Industries,Mid-Market,BU-AP,NET30,30,240000.0
+C-0103,Crescent Analytics,Mid-Market,BU-AP,NET30,30,240000.0
+C-0104,Lumen Retail Group,Mid-Market,BU-AP,NET30,30,240000.0
+C-0105,Horizon Energy,Mid-Market,BU-AP,NET30,30,240000.0
+C-0106,Keystone Holdings,SMB,BU-AP,NET15,15,75000.0
+C-0107,Silverline Systems,SMB,BU-AP,NET30,30,75000.0
+C-0108,Apex Retail Group,SMB,BU-AP,NET30,30,75000.0
+C-0109,Harbor Holdings,SMB,BU-AP,NET15,15,75000.0
+C-0110,Clearview Logistics,SMB,BU-AP,NET30,30,75000.0
+C-0111,Silverline Supply,SMB,BU-AP,NET30,30,75000.0
+C-0112,Brightpath Partners,SMB,BU-AP,NET30,30,75000.0
+C-0113,Lumen Analytics,SMB,BU-AP,NET30,30,75000.0
+C-0114,Keystone Retail Group,SMB,BU-AP,NET30,30,75000.0
+C-0115,Summit Health,SMB,BU-AP,NET30,30,75000.0
+C-0116,Brightpath Systems,SMB,BU-AP,NET30,30,75000.0
+C-0117,Granite Engineering,SMB,BU-AP,NET30,30,75000.0
+C-0118,Kingsmere Housing Agency,Public Sector,BU-AP,NET30,30,360000.0
+C-0119,Millbrook Water District,Public Sector,BU-AP,NET30,30,360000.0
+C-0120,Hollowell Housing Agency,Public Sector,BU-AP,NET30,30,360000.0

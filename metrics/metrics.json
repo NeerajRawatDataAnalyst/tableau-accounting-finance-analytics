@@ -1,0 +1,336 @@
+{
+  "as_of_date": "2026-06-30",
+  "row_counts": {
+    "fact_gl": 18881,
+    "fact_ar_invoice": 7050,
+    "fact_ar_payment": 6638,
+    "fact_ap_bill": 3087,
+    "fact_ap_payment": 2993,
+    "fact_budget": 1470,
+    "dim_customer": 120,
+    "dim_vendor": 44,
+    "dim_cost_center": 12,
+    "dim_account": 21,
+    "journal_entries": 8554
+  },
+  "data_quality": {
+    "checks": 14,
+    "pass": 12,
+    "warn": 2,
+    "fail": 0,
+    "results": [
+      {
+        "check_id": "DQ01",
+        "check_name": "Every journal entry balances (debits = credits)",
+        "severity": "error",
+        "failed_rows": 0,
+        "status": "PASS"
+      },
+      {
+        "check_id": "DQ02",
+        "check_name": "Trial balance nets to zero in every period",
+        "severity": "error",
+        "failed_rows": 0,
+        "status": "PASS"
+      },
+      {
+        "check_id": "DQ03",
+        "check_name": "AR subledger reconciles to GL control 1100 (periods out of balance)",
+        "severity": "warn",
+        "failed_rows": 8,
+        "status": "WARN"
+      },
+      {
+        "check_id": "DQ04",
+        "check_name": "AP subledger reconciles to GL control 2000 (periods out of balance)",
+        "severity": "warn",
+        "failed_rows": 0,
+        "status": "PASS"
+      },
+      {
+        "check_id": "DQ05",
+        "check_name": "Duplicate vendor invoice candidates",
+        "severity": "warn",
+        "failed_rows": 21,
+        "status": "WARN"
+      },
+      {
+        "check_id": "DQ06",
+        "check_name": "AR payments reference an existing invoice",
+        "severity": "error",
+        "failed_rows": 0,
+        "status": "PASS"
+      },
+      {
+        "check_id": "DQ07",
+        "check_name": "No invoice over-applied (payments + write-offs <= amount)",
+        "severity": "error",
+        "failed_rows": 0,
+        "status": "PASS"
+      },
+      {
+        "check_id": "DQ08",
+        "check_name": "AP bills reference valid vendor, cost center and account",
+        "severity": "error",
+        "failed_rows": 0,
+        "status": "PASS"
+      },
+      {
+        "check_id": "DQ09",
+        "check_name": "P&L journal lines carry a cost center",
+        "severity": "error",
+        "failed_rows": 0,
+        "status": "PASS"
+      },
+      {
+        "check_id": "DQ10",
+        "check_name": "Primary keys unique (invoice, receipt, bill, journal line)",
+        "severity": "error",
+        "failed_rows": 0,
+        "status": "PASS"
+      },
+      {
+        "check_id": "DQ11",
+        "check_name": "Transaction dates inside the reporting window",
+        "severity": "error",
+        "failed_rows": 0,
+        "status": "PASS"
+      },
+      {
+        "check_id": "DQ12",
+        "check_name": "Every cost center with actuals has a budget for the period",
+        "severity": "warn",
+        "failed_rows": 0,
+        "status": "PASS"
+      },
+      {
+        "check_id": "DQ13",
+        "check_name": "Subledger amounts are positive",
+        "severity": "error",
+        "failed_rows": 0,
+        "status": "PASS"
+      },
+      {
+        "check_id": "DQ14",
+        "check_name": "Manual journals have a named (non-service) poster",
+        "severity": "error",
+        "failed_rows": 0,
+        "status": "PASS"
+      }
+    ]
+  },
+  "working_capital_latest": {
+    "period": "2026-06",
+    "dso_days": 44.7,
+    "dio_days": 58.5,
+    "dpo_days": 31.2,
+    "ccc_days": 72.0,
+    "cash_balance": 30793154.35,
+    "ar_balance": 8882732.23,
+    "ap_balance": 2508146.56
+  },
+  "working_capital_2025_06": {
+    "dso_days": 41.4,
+    "dio_days": 55.5,
+    "dpo_days": 42.7,
+    "ccc_days": 54.3
+  },
+  "pnl_ltm": {
+    "revenue": 70689249.25,
+    "opex": 40213815.04,
+    "cogs": 16472774.42,
+    "net_income": 14089998.05
+  },
+  "receivables": {
+    "open_ar": 8931232.23,
+    "ar_90_plus": 28303.07,
+    "ar_90_plus_share": 0.0032,
+    "cei_latest": 76.2,
+    "cei_avg_ltm": 72.35,
+    "bad_debt_ratio_ltm": 0.0053,
+    "writeoffs_total": 701706.64,
+    "segments": [
+      {
+        "segment": "Public Sector",
+        "wavg_days_to_pay": 76.2,
+        "wavg_days_late": 46.2,
+        "share_paid_late": 1.0,
+        "open_ar": 1405194.64,
+        "sales_91d": 1830530.72,
+        "segment_dso_days": 69.9
+      },
+      {
+        "segment": "SMB",
+        "wavg_days_to_pay": 37.3,
+        "wavg_days_late": 10.3,
+        "share_paid_late": 0.77,
+        "open_ar": 484790.27,
+        "sales_91d": 1174482.55,
+        "segment_dso_days": 37.6
+      },
+      {
+        "segment": "Mid-Market",
+        "wavg_days_to_pay": 37.1,
+        "wavg_days_late": 7.1,
+        "share_paid_late": 0.76,
+        "open_ar": 2309931.28,
+        "sales_91d": 5723471.46,
+        "segment_dso_days": 36.7
+      },
+      {
+        "segment": "Enterprise",
+        "wavg_days_to_pay": 40.9,
+        "wavg_days_late": 3.1,
+        "share_paid_late": 0.641,
+        "open_ar": 4731316.04,
+        "sales_91d": 9363932.05,
+        "segment_dso_days": 46.0
+      }
+    ],
+    "slowest_segment": "Public Sector"
+  },
+  "payables": {
+    "discount_capture_rate": 0.5277,
+    "discount_taken_total": 191475.78,
+    "discount_missed_total": 171402.14,
+    "duplicate_detection": {
+      "candidates": 21,
+      "high_confidence": 19,
+      "medium_confidence": 2,
+      "planted": 22,
+      "true_positives": 21,
+      "precision": 1.0,
+      "recall": 0.9545,
+      "paid_twice_count": 16,
+      "paid_twice_amount": 98956.88
+    }
+  },
+  "budget_vs_actual_since_2025_07": {
+    "most_over_budget_cost_center": "CC-230",
+    "cost_centers": [
+      {
+        "cost_center_id": "CC-230",
+        "cost_center_name": "Marketing EU",
+        "actual": 2463818.46,
+        "budget": 2136220.52,
+        "variance_pct": 0.1534
+      },
+      {
+        "cost_center_id": "CC-210",
+        "cost_center_name": "Sales EU",
+        "actual": 3039096.3,
+        "budget": 2947310.46,
+        "variance_pct": 0.0311
+      },
+      {
+        "cost_center_id": "CC-110",
+        "cost_center_name": "Sales NA",
+        "actual": 4667039.42,
+        "budget": 4542094.8,
+        "variance_pct": 0.0275
+      },
+      {
+        "cost_center_id": "CC-320",
+        "cost_center_name": "Engineering APAC",
+        "actual": 2700267.13,
+        "budget": 2653352.1,
+        "variance_pct": 0.0177
+      },
+      {
+        "cost_center_id": "CC-340",
+        "cost_center_name": "G&A APAC",
+        "actual": 2309382.7,
+        "budget": 2287845.06,
+        "variance_pct": 0.0094
+      },
+      {
+        "cost_center_id": "CC-240",
+        "cost_center_name": "G&A EU",
+        "actual": 3335932.99,
+        "budget": 3311331.78,
+        "variance_pct": 0.0074
+      },
+      {
+        "cost_center_id": "CC-140",
+        "cost_center_name": "G&A NA",
+        "actual": 5322635.33,
+        "budget": 5297433.6,
+        "variance_pct": 0.0048
+      },
+      {
+        "cost_center_id": "CC-130",
+        "cost_center_name": "Marketing NA",
+        "actual": 3294667.25,
+        "budget": 3286493.1,
+        "variance_pct": 0.0025
+      },
+      {
+        "cost_center_id": "CC-220",
+        "cost_center_name": "Delivery EU",
+        "actual": 3811253.86,
+        "budget": 3832619.7,
+        "variance_pct": -0.0056
+      },
+      {
+        "cost_center_id": "CC-120",
+        "cost_center_name": "Operations NA",
+        "actual": 5820365.02,
+        "budget": 5896338.0,
+        "variance_pct": -0.0129
+      },
+      {
+        "cost_center_id": "CC-310",
+        "cost_center_name": "Sales APAC",
+        "actual": 2000307.34,
+        "budget": 2038891.5,
+        "variance_pct": -0.0189
+      },
+      {
+        "cost_center_id": "CC-330",
+        "cost_center_name": "Marketing APAC",
+        "actual": 1449049.24,
+        "budget": 1478921.9,
+        "variance_pct": -0.0202
+      }
+    ]
+  },
+  "close": {
+    "close_days_first_6m_avg": 9.3333,
+    "close_days_last_6m_avg": 6.0,
+    "manual_journal_pct_first_6m": 0.3624,
+    "manual_journal_pct_last_6m": 0.1975
+  },
+  "reconciliation": {
+    "ar_periods_out_of_balance": 8,
+    "ar_first_break_period": "2025-11",
+    "ar_break_amount": -48500.0,
+    "ap_periods_out_of_balance": 0
+  },
+  "cash_forecast_backtest": {
+    "origins": 10,
+    "first_origin": "2025-06-29",
+    "last_origin": "2026-03-08",
+    "horizon_weeks": 13,
+    "weekly_wape": {
+      "model": 0.1587,
+      "pooled": 0.1564,
+      "naive": 0.1594
+    },
+    "total_13w_ape": {
+      "model": 0.0287,
+      "pooled": 0.0276,
+      "naive": 0.0639
+    },
+    "bias": {
+      "model": 0.0239,
+      "pooled": 0.0241,
+      "naive": -0.0057
+    },
+    "runtime_seconds": 0.35
+  },
+  "cash_forecast_next_13w": {
+    "receipts": 18217100.9687,
+    "ap_disbursements": 2501589.2
+  },
+  "build_seconds": 0.94
+}

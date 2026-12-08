@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local warehouse and caches
+*.duckdb
+*.duckdb.wal
+output/
+tools/_html/
+
+# Secrets and local config (never commit)
+.env
+.env.*
+*.pem
+.claude/settings.local.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Tableau workbook binaries are added deliberately, not by accident
+*.twbx
+*.tdsx
+*.hyper

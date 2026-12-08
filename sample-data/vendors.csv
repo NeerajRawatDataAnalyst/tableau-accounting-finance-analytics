@@ -1,0 +1,45 @@
+vendor_id,vendor_name,category,default_account_id,payment_terms,terms_days,discount_pct,discount_days
+V-001,Silverline Castings,Materials,1200,2/10 NET30,30,0.02,10
+V-002,Meridian Polymers,Materials,1200,2/10 NET30,30,0.02,10
+V-003,Keystone Fasteners,Materials,1200,2/10 NET30,30,0.02,10
+V-004,Summit Components,Materials,1200,2/10 NET30,30,0.02,10
+V-005,Granite Fasteners,Materials,1200,NET45,45,0.0,0
+V-006,Apex Components,Materials,1200,NET45,45,0.0,0
+V-007,Sterling Fasteners,Materials,1200,NET45,45,0.0,0
+V-008,Cobalt Castings,Materials,1200,NET45,45,0.0,0
+V-009,Westfield Metals,Materials,1200,NET45,45,0.0,0
+V-010,Trident Fasteners,Materials,1200,NET45,45,0.0,0
+V-011,Brightpath Media,Marketing,6200,2/10 NET30,30,0.02,10
+V-012,Brightpath Events,Marketing,6200,2/10 NET30,30,0.02,10
+V-013,Sterling Media,Marketing,6200,NET30,30,0.0,0
+V-014,Meridian Digital,Marketing,6200,NET30,30,0.0,0
+V-015,Highland Media,Marketing,6200,NET30,30,0.0,0
+V-016,Trident Digital,Marketing,6200,NET30,30,0.0,0
+V-017,Granite Digital,Marketing,6200,NET30,30,0.0,0
+V-018,Crescent Events,Marketing,6200,NET30,30,0.0,0
+V-019,Evergreen Corporate Travel,Travel,6300,NET30,30,0.0,0
+V-020,Horizon Corporate Travel,Travel,6300,NET30,30,0.0,0
+V-021,Trident Corporate Travel,Travel,6300,NET30,30,0.0,0
+V-022,Harbor Travel,Travel,6300,NET30,30,0.0,0
+V-023,Highland Corporate Travel,Travel,6300,NET30,30,0.0,0
+V-024,Cloudway Software,IT & Software,6400,NET30,30,0.0,0
+V-025,Summit Software,IT & Software,6400,NET30,30,0.0,0
+V-026,Meridian IT Services,IT & Software,6400,NET30,30,0.0,0
+V-027,Granite Software,IT & Software,6400,NET30,30,0.0,0
+V-028,Pioneer IT Services,IT & Software,6400,NET30,30,0.0,0
+V-029,Apex IT Services,IT & Software,6400,NET30,30,0.0,0
+V-030,Evergreen IT Services,IT & Software,6400,NET30,30,0.0,0
+V-031,Oakridge Legal LLP,Professional Services,6500,2/10 NET30,30,0.02,10
+V-032,Highland Consulting,Professional Services,6500,NET30,30,0.0,0
+V-033,Trident Consulting,Professional Services,6500,NET30,30,0.0,0
+V-034,Cobalt Legal LLP,Professional Services,6500,NET30,30,0.0,0
+V-035,Silverline Legal LLP,Professional Services,6500,NET30,30,0.0,0
+V-036,Pioneer Consulting,Professional Services,6500,NET30,30,0.0,0
+V-037,Vantage Advisory,Professional Services,6500,NET30,30,0.0,0
+V-038,Keystone Properties,Landlord,6100,NET30,30,0.0,0
+V-039,Highland Properties,Landlord,6100,NET30,30,0.0,0
+V-040,Cobalt Realty,Landlord,6100,NET30,30,0.0,0
+V-041,Highland Facility Services,Facilities Services,6100,NET30,30,0.0,0
+V-042,Keystone Facility Services,Facilities Services,6100,NET30,30,0.0,0
+V-043,Trident Maintenance,Facilities Services,6100,NET30,30,0.0,0
+V-044,Silverline Maintenance,Facilities Services,6100,NET30,30,0.0,0
